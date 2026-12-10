@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Blog
+node_modules/
+blog/node_modules/
+blog/dist/
+.vercel/
+
+# LaTeX build artifacts (keep main.pdf!)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# Secrets / Environment
+.env
+.env.*
+*.pem
+*.key
+.modal.toml
+
+# OS
+.DS_Store
+Thumbs.db
